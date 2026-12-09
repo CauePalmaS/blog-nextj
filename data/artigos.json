@@ -1,0 +1,24 @@
+
+[
+  {
+    "title": "O que é Inteligência Artificial?",
+    "author": "Carlos Silva",
+    "date": "2026-11-20",
+    "description": "Entenda o conceito de inteligência artificial e como ela está transformando o mundo.",
+    "content": "A Inteligência Artificial (IA) é uma área da tecnologia que desenvolve sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana. Entre essas tarefas estão reconhecer imagens, compreender textos, identificar padrões e tomar decisões. Atualmente, a IA está presente em diversos setores, como educação, saúde, indústria e entretenimento."
+  },
+  {
+    "title": "A importância da Programação",
+    "author": "Mariana Oliveira",
+    "date": "2026-11-22",
+    "description": "Descubra por que aprender programação é importante no mundo atual.",
+    "content": "A programação é o processo de criar instruções para que computadores executem determinadas tarefas. Ela está presente em praticamente todos os sistemas digitais que utilizamos diariamente. Aprender programação desenvolve o raciocínio lógico, a capacidade de resolver problemas e permite criar soluções tecnológicas."
+  },
+  {
+    "title": "O futuro do Desenvolvimento Web",
+    "author": "Pedro Santos",
+    "date": "2026-11-25",
+    "description": "Conheça as tendências e tecnologias que estão transformando o desenvolvimento web.",
+    "content": "O desenvolvimento web está em constante evolução. Tecnologias como React, Next.js e TypeScript permitem criar aplicações modernas, rápidas e interativas. Além disso, a preocupação com desempenho, acessibilidade e otimização para mecanismos de busca tornou-se cada vez mais importante."
+  }
+]
